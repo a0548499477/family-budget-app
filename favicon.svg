@@ -1,21 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
-  <defs>
-    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#14b8a6"/>
-      <stop offset="1" stop-color="#047857"/>
-    </linearGradient>
-    <linearGradient id="w" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#ffffff"/>
-      <stop offset="1" stop-color="#ecfdf5"/>
-    </linearGradient>
-  </defs>
-  <rect width="512" height="512" rx="112" fill="url(#g)"/>
-  <circle cx="400" cy="108" r="150" fill="#ffffff" opacity="0.08"/>
-  <!-- house -->
-  <path d="M256 92 L420 226 Q432 236 420 246 L404 246 L404 400 Q404 420 384 420 L128 420 Q108 420 108 400 L108 246 L92 246 Q80 236 92 226 Z" fill="url(#w)"/>
-  <!-- shekel sign -->
-  <g fill="none" stroke="#047857" stroke-width="26" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M182 372 V262 H266 Q290 262 290 286 V330"/>
-    <path d="M330 262 V352 Q330 372 310 372 H226 V306"/>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16">
+  <!-- 16px cut: roof + home + ₪. Every vertical/horizontal edge sits on a whole pixel and the roof is exactly 45°,
+       so it stays sharp (also the SVG favicon). Keep coordinates integral when editing. -->
+  <rect width="16" height="16" rx="3" fill="#0a6a59"/>
+  <path fill="#ffffff" d="M2 8 L8 2 L14 8 V15 H2 Z"/>
+  <path fill="#ffc540" d="M1 7 L8 0 L15 7 V10 L8 3 L1 10 Z"/>
+  <path fill="#053d35" d="M4 8h6v4H9V9H5v5H4z M11 8h1v6H6v-4h1v3h4z"/>
 </svg>
